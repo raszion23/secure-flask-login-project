@@ -1,0 +1,42 @@
+/* Background image */
+body {
+	background: url("../img/kame_house.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	height: 100vh;
+}
+
+/* Display items horizontally */
+.form-inline {
+	display: flex;
+	flex-flow: row wrap;
+	align-items: center;
+}
+
+/* Margins */
+.form-inline label {
+	margin: 5px 10px 5px 0px;
+}
+
+/* Input fields */
+.form-inline input {
+	vertical-align: middle;
+	margin: 5px 10px 5px 0;
+	padding: 10px;
+	background-color: #fff;
+	border: 1px solid #ddd;
+}
+
+/* Button */
+.form-inline button {
+	padding: 10px 20px;
+	margin: 0 5px;
+	background-color: dodgerblue;
+	border: 1px solid #ddd;
+	color: white;
+}
+
+/* Glow of button */
+.form-inline button:hover {
+	background-color: royalblue;
+}

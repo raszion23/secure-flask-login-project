@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Son Goku</title>
+</head>
+<body>
+
+<!-- Log Out -->
+<button class="logout" onclick="location.href='logout'" type="button">Log Out</button>
+
+<!-- Header -->
+<div class="header">
+    <h1 style="margin-bottom:0px;">1. Son Goku</h1>
+    <a href="{{ url_for('main') }}" style="display:inline-block; margin-bottom:0px; margin-right:20px;"><h4>Home</h4>
+    </a>
+    <a href="{{ url_for('broly') }}" style="display:inline-block; margin-bottom:0px; margin-top:0px;"><h4>Next</h4></a>
+</div>
+
+<!-- Create column layout -->
+<div class="row">
+    <div class="column side"></div>
+    <div class="column middle">
+        <!-- images -->
+        <div>
+            <img alt="Goku Banner" src="{{url_for('static',filename='img/dbs-goku.jpg')}}">
+        </div>
+
+        <h2>Strongest in the Universe</h2>
+        <!-- Goku Txt -->
+        <p>
+            {{ content }}
+        </p>
+
+        <h3 style="margin-bottom:10px;">Popular Techniques</h3>
+        <!-- Unordered List -->
+        <ul style="font-size:25px; margin:0px;">
+            <li>Super Saiyan Transformation</li>
+            <li>Kamehameha</li>
+            <li>Kaio-Ken</li>
+            <li>Spirit Bomb</li>
+            <li>Instant Transmission</li>
+        </ul>
+    </div>
+    <div class="column side"></div>
+</div>
+
+<div class="footer">
+    <!-- Navigation -->
+    <a href="{{ url_for('main') }}" style="display:inline-block; margin-bottom:0px; margin-right:20px;"><h4>Home</h4>
+    </a>
+    <a href="{{ url_for('broly') }}" style="display:inline-block; margin-bottom:0px; margin-top:0px;"><h4>Next</h4></a>
+
+    <!-- External Links -->
+    <h4 style="margin-top:0px; margin-bottom:10px;">External Links</h4>
+    <h5><a href="https://dragonball.fandom.com/wiki/Goku" title="Go to Goku's Wiki">Goku's Wiki</a></h5>
+    <h5><a href="https://en.wikipedia.org/wiki/Goku" title="Go to Wikipedia for Goku">Wikipedia</a></h5>
+
+    <!-- Date and time -->
+    <h4>{{ date }}</h4>
+</div>
+</body>
+</html>

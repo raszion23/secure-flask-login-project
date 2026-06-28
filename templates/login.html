@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+    <link href="{{ url_for('static', filename='css/login_style.css') }}" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Log In</title>
+</head>
+<body>
+<!-- Login Form -->
+<form class="form-inline" method=post>
+    <label for="username"><b>Username</b></label>
+    <input id="username" name="username" placeholder="Enter Username" type="text">
+
+    <label for="password"><b>Password</b></label>
+    <input id="password" name="password" placeholder="Enter Password" type="password">
+
+    <button class="button" type="submit">Login</button>
+    <button class="button" onclick="location.href='register'" type="button">Register</button>
+    </a>
+</form>
+
+<!-- Flash Messages -->
+{% for message in get_flashed_messages() %}
+<div class="flash"><b>{{ message }}</b></div>
+{% endfor %}
+
+</body>
+</html>

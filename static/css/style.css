@@ -1,0 +1,164 @@
+/* Change font */
+html {
+	font-family: "Times New Roman", Times, serif;
+}
+
+/* Box size */
+* {
+	box-sizing: border-box;
+}
+
+/* Header */
+.header {
+	background: rgba(236, 236, 236, 0.5);
+	padding: 20px;
+	text-align: center;
+	width: 50%;
+	margin: auto;
+}
+
+/* Background image */
+body {
+	background: url("../img/kai_world.png");
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+
+/* Page image */
+img {
+	max-width: 100%;
+	object-fit: contain;
+}
+
+/* Create three unequal columns that floats next to each other */
+.column {
+	float: left;
+	padding: 10px;
+}
+
+/* Left and right column */
+.column.side {
+	width: 25%;
+}
+
+/* Middle column */
+.column.middle {
+	width: 50%;
+	background: rgba(236, 236, 236, 0.5);
+}
+
+/* Clear floats after the columns */
+.row:after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+/* Footer */
+.footer {
+	text-align: center;
+	background: rgba(236, 236, 236, 0.5);
+	padding: 10px;
+	width: 50%;
+	margin: auto;
+}
+
+/* Center table */
+.center {
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 20px;
+}
+
+/* Table data cell */
+td {
+	border: 1px solid black;
+	width: 80px;
+	height: 80px;
+}
+
+/* Icon in table */
+img.icon {
+	width: 75%;
+	height: auto;
+	margin: auto;
+}
+
+/* Logout button */
+.logout {
+    position:fixed;
+    right:10px;
+    top:5px;
+	padding: 10px 20px;
+	margin: 0 5px;
+	background-color: rgb(140, 140, 148);
+	border: 1px solid #ddd;
+	color: white;
+}
+
+/* Glow of button */
+.logout:hover {
+	background-color: royalblue;
+}
+
+/* reset password button */
+.reset {
+    position:fixed;
+    left:10px;
+    top:5px;
+	padding: 10px 20px;
+	margin: 0 5px;
+	background-color: rgb(140, 140, 148);
+	border: 1px solid #ddd;
+	color: white;
+}
+
+/* Glow of button */
+.reset:hover {
+	background-color: royalblue;
+}
+
+/* Font Size */
+h1 {
+	font-size: 60px;
+}
+
+h2 {
+	font-size: 40px;
+}
+
+h3 {
+	font-size: 30px;
+}
+
+h4 {
+	font-size: 25px;
+}
+
+p {
+	font-size: 25px;
+}
+
+ol {
+	font-size: 25px;
+	display: table;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+ul {
+	font-size: 20px;
+}
+
+h5 {
+	font-size: 20px;
+	margin: auto;
+}
+
+/* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
+@media (max-width: 600px) {
+	.column.side,
+	.column.middle {
+		width: 100%;
+	}
+}
